@@ -5,7 +5,7 @@
 @font-face {
   font-family: 'RollForgeCustom';
   src: url('../assets/fonts/rollforge-font.ttf') format('truetype'),
-  font-weight: normal;
+    font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
@@ -95,7 +95,8 @@ img {
   gap: 0.6rem;
   cursor: pointer;
   transition: transform var(--transition);
-  margin-left: -1rem; /* Desplaza el logo más a la izquierda */
+  margin-left: -1rem;
+  /* Desplaza el logo más a la izquierda */
 }
 
 .navbar__logo:hover {
@@ -103,7 +104,8 @@ img {
 }
 
 .navbar__logo img#logo-img {
-  height: 75px; /* Logo más grande */
+  height: 75px;
+  /* Logo más grande */
   width: auto;
 }
 
@@ -267,11 +269,13 @@ img {
 }
 
 .hero__glow {
-  display: none; /* Eliminar el brillo blanco */
+  display: none;
+  /* Eliminar el brillo blanco */
 }
 
 .hero__text {
-  color: var(--text-main); /* Cambiado de --text-muted para más brillo */
+  color: var(--text-main);
+  /* Cambiado de --text-muted para más brillo */
   font-size: clamp(0.95rem, 1.5vw, 1.1rem);
   font-weight: 300;
   white-space: pre-line;
@@ -392,6 +396,10 @@ img {
   background: linear-gradient(135deg, #232030, #17151f);
   letter-spacing: 0.05em;
   font-weight: normal;
+}
+
+.game-card[data-game-id="rollstories"] .game-card__text-display {
+  font-size: clamp(1.4rem, 4vw, 2.4rem);
 }
 
 .game-card:hover .game-card__text-display {
@@ -549,7 +557,7 @@ img {
     text-align: left;
     gap: 2rem;
   }
-  
+
   .footer__social {
     align-items: flex-start;
   }

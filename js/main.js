@@ -18,15 +18,15 @@ function renderGameCards(lang) {
 
     const imageContent = game.image
       ? `<img src="${game.image}" alt="${game.name}">`
-      : game.id === "rollstories"
-      ? `<div class="game-card__text-display">${game.name}</div>`
-      : `<div class="game-card__placeholder">
+      : (game.id === "rollstories" || game.id === "oca-borracha")
+        ? `<div class="game-card__text-display">${game.name}</div>`
+        : `<div class="game-card__placeholder">
            <span class="dice">🎲</span>
            <span>${lang === "en" ? "Image coming soon" : lang === "ru" ? "Изображение скоро появится" : "Imagen próximamente"}</span>
          </div>`;
 
     // Para rollstories, mostrar solo el hint sin el nombre
-    const titleBar = game.id === "rollstories"
+    const titleBar = (game.id === "rollstories" || game.id === "oca-borracha")
       ? `<div class="game-card__title-bar game-card__title-bar--minimal">
            <div class="game-card__hint" data-i18n="games.front_hint">${TRANSLATIONS[lang]?.["games.front_hint"] || ""}</div>
          </div>`
@@ -48,10 +48,10 @@ function renderGameCards(lang) {
             <div class="game-card__back-title">${game.name}</div>
             <p class="game-card__summary">${summary}</p>
           </div>
-          <button class="game-card__play-btn" data-link="${game.link}">
-            <span data-i18n="games.play_button">${TRANSLATIONS[lang]?.["games.play_button"] || "Play"}</span>
-            <span aria-hidden="true">→</span>
-          </button>
+            <button class="game-card__play-btn" data-link="${game.link || ""}">
+              <span>${game.link ? TRANSLATIONS[lang]?.["games.play_button"] || "Play" : lang === "en" ? "In development" : lang === "ru" ? "В разработке" : "En desarrollo"}</span>
+              ${game.link ? '<span aria-hidden="true">→</span>' : ""}
+            </button>
         </div>
       </div>
     `;

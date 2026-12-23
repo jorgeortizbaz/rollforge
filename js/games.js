@@ -17,7 +17,18 @@ const GAMES = [
       en: "Short role-playing stories where you can experience the adventure in a simple system, where decision-making and dice rolls will determine the course of the story. Explore, decide, and have fun!",
       ru: "Короткие ролевые истории, где вы сможете испытать приключение в простой системе, где принятие решений и броски кубиков определяют ход истории. Исследуйте, принимайте решения и получайте удовольствие!"
     }
+  },
+{
+  id: "oca-borracha",
+  name: "La Oca Borracha",
+  image: null,
+  link: null,
+  summary: {
+    es: "El clásico juego de la oca para 2 a 8 jugadores, con tablero de 63 casillas, dado y retos para beber según la casilla en la que caigas.",
+    en: "The classic goose board game for 2 to 8 players, with a 63-square board, dice and drinking challenges depending on the square you land on.",
+    ru: "Классическая игра «Гусь» для 2–8 игроков: поле из 63 клеток, кубик и задания на выпивку в зависимости от клетки, на которую вы попадёте."
   }
+},
   // Añade más objetos aquí para más juegos:
   // {
   //   id: "otro-juego",
